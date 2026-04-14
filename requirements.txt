@@ -17,7 +17,7 @@ platformdirs==4.5.1
 pluggy==1.6.0
 pre_commit==4.5.1
 Pygments==2.19.2
-pytest==9.0.2
+pytest==9.0.3
 pytest-cov==7.0.0
 pytokens==0.3.0
 PyYAML==6.0.3
